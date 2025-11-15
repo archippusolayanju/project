@@ -1,0 +1,405 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+  background: #f7f7f7;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar {
+  background: #f56c86;            
+  width: 250px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 18px;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: inline-block;
+  margin-bottom: 10px;
+  border: 3px solid rgba(255,255,255,0.12);
+}
+
+.profile h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.profile p {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.sidebar nav {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: start;
+}
+
+.sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  width: 100%;
+  transition: background .18s ease;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: rgba(255,255,255,0.12);
+}
+
+.sidebar nav a img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.sidebar nav a .label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #fff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 22px;
+  overflow: auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.topbar h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+.date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.date-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.date input {
+  border: 1px solid #e6e6e6;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+}
+
+.subtext {
+  color: #7a7a7a;
+  margin: 8px 0 18px;
+  font-size: 14px;
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+  min-height: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card h4 {
+  font-size: 13px;
+  color: #606060;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.card p {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+
+.chart, .bestselling {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+.chart h4, .bestselling h4 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.chart img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.bestselling .item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.bestselling .item img {
+  width: 44px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.bestselling .item p {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.bestselling .item span {
+  display: block;
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.orders {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+  margin-bottom: 18px;
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.orders-header a img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  font-size: 14px;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 10px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.orders td img {
+  width: 36px;
+  height: 48px;
+  object-fit: cover;
+  margin-right: 8px;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+
+tbody tr:nth-child(even) {
+  background: #fbfbfb;
+}
+
+.status {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  display: inline-block;
+}
+
+.status.pending   { background: #f6a623; }  
+.status.cancelled { background: #e14c68; }  
+.status.shipped   { background: #4da6e3; }  
+.status.delivered { background: #4bbf73; }  
+
+.weekly {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+  margin-bottom: 18px;
+}
+
+.weekly h4 { margin-bottom: 12px; }
+
+.customer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid #f3f3f3;
+}
+
+.customer:first-of-type {
+  border-top: none;
+}
+
+.customer img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.customer > div {
+  flex: 1;
+}
+
+.customer button,
+.customer a img {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+
+.customer a img {
+  width: 30px;
+  height: 30px;
+}
+
+@media (max-width: 992px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  .overview {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+
+  .dashboard {
+    flex-direction: column;
+  }
+
+
+  .sidebar {
+    width: 100%;
+    padding: 12px;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+  }
+
+
+  .profile h3,
+  .profile p {
+    display: none;
+  }
+
+  .profile img {
+    width: 46px;
+    height: 46px;
+  }
+
+
+  .sidebar nav {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    margin-top: 0;
+  }
+
+  .sidebar nav a {
+    padding: 8px;
+    justify-content: center;
+    min-width: 44px;
+  }
+
+  
+  .main-content {
+    padding: 14px;
+  }
+
+  th, td {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+  .profile img { width: 40px; height: 40px; }
+  .sidebar nav a img { width: 20px; height: 20px; }
+  .date input { font-size: 13px; padding: 7px 8px; }
+  .card p { font-size: 16px; }
+  .chart h4, .bestselling h4 { font-size: 14px; }
+}

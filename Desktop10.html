@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore's dashboard page</title>
+    <link rel="stylesheet" href="Desktop10.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+      <div class="dashboard">
+
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="profile.jpg" alt="Profile Image" />
+        <h3>Bookit Bookstore</h3>
+        <p>bookitbookstore@email.com</p>
+      </div>
+
+      <nav>
+        <a href="#"><img src="dashboard-icon.png" alt="Dashboard Icon"></a>
+        <a href="#"><img src="add-product-icon.png" alt="Add Product Icon"></a>
+        <a href="#"><img src="product-icon.png" alt="Products Icon"></a>
+        <a href="#"><img src="message-icon.png" alt="Messages Icon"></a>
+        <a href="#"><img src="customers-icon.png" alt="Customers Icon"></a>
+        <a href="#"><img src="settings-icon.png" alt="Settings Icon"></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <h2>Welcome Back Bookit Bookstore.</h2>
+        <div class="date">
+          <img src="calendar-icon.png" alt="Date Icon" class="date-icon">
+          <input type="text" value="July 21st to 27th" readonly />
+        </div>
+      </header>
+
+      <p class="subtext">Here’s what is happening in your store</p>
+
+      <section class="overview">
+        <div class="card">
+          <h4>Total Sales</h4>
+          <p>₦78,509</p>
+        </div>
+        <div class="card">
+          <h4>Total Orders</h4>
+          <p>5209</p>
+        </div>
+        <div class="card">
+          <h4>New Customers</h4>
+          <p>509</p>
+        </div>
+        <div class="card">
+          <h4>Products</h4>
+          <p>8,509</p>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="chart">
+          <h4>Sales for the month</h4>
+          <img src="chart-placeholder.jpg" alt="Sales Chart" />
+        </div>
+        <div class="bestselling">
+          <h4>Most Selling Products</h4>
+          <div class="item">
+            <img src="book1.jpg" alt="Book" />
+            <div>
+              <p>Real Americans</p>
+              <span>421 Sales</span>
+            </div>
+          </div>
+          <div class="item">
+            <img src="book2.jpg" alt="Book" />
+            <div>
+              <p>Atomic Habits</p>
+              <span>269 Sales</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="orders">
+        <div class="orders-header">
+          <h4>Recent Orders</h4>
+          <a href="#"><img src="viewall-icon.png" alt="View All Icon"></a>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Product</th>
+              <th>Customer</th>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><img src="book1.jpg" alt=""> Real Americans</td>
+              <td>John Doe</td>
+              <td>#32189</td>
+              <td>24th July 2024</td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><img src="book1.jpg" alt=""> Real Americans</td>
+              <td>John Doe</td>
+              <td>#32189</td>
+              <td>24th July 2024</td>
+              <td><span class="status cancelled">Cancelled</span></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><img src="book1.jpg" alt=""> Real Americans</td>
+              <td>John Doe</td>
+              <td>#32189</td>
+              <td>24th July 2024</td>
+              <td><span class="status shipped">Shipped</span></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><img src="book1.jpg" alt=""> Real Americans</td>
+              <td>John Doe</td>
+              <td>#32189</td>
+              <td>24th July 2024</td>
+              <td><span class="status delivered">Delivered</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="weekly">
+        <h4>Weekly Top Customers</h4>
+        <div class="customer">
+          <img src="avatar1.jpg" alt="">
+          <div>
+            <p>John Doe</p>
+            <span>7 Orders</span>
+          </div>
+          <a href="#"><img src="view-icon.png" alt="View Button"></a>
+        </div>
+        <div class="customer">
+          <img src="avatar2.jpg" alt="">
+          <div>
+            <p>Sarah Allen</p>
+            <span>6 Orders</span>
+          </div>
+          <a href="#"><img src="view-icon.png" alt="View Button"></a>
+        </div>
+        <div class="customer">
+          <img src="avatar3.jpg" alt="">
+          <div>
+            <p>Michael King</p>
+            <span>5 Orders</span>
+          </div>
+          <a href="#"><img src="view-icon.png" alt="View Button"></a>
+        </div>
+        <div class="customer">
+          <img src="avatar4.jpg" alt="">
+          <div>
+            <p>Layla Day</p>
+            <span>4 Orders</span>
+          </div>
+          <a href="#"><img src="view-icon.png" alt="View Button"></a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

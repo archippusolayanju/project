@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<header>
+        <nav>
+            <ul class="head">
+                <li><img src="./image/Frame 35172.png" alt=""></li>
+                <form action=""></form>
+                <li><img src="./image/Frame 36013.png" alt=""></li>
+                <li>Bookstores</li>
+                <li>Help</li>
+                <li><img src="./image/love-svgrepo-com 1.png" alt=""></li>
+                <li><img src="./image/material-symbols_shopping-cart-outline-rounded.png" alt=""></li>
+                <li><img src="./image/Vector.png" alt=""></li>
+            </ul>
+        </nav>
+        <div>
+            <p>Shop At Your Convenience - Anytime Anywhere</p>
+        </div>
+    </header>
+<body>
+    
+<style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fafafa;
+      text-align: center;
+    }
+
+    h1, h2 {
+      margin: 40px 0 30px;
+      font-size: 2em;
+      color: #222;
+    }
+
+    .genres-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      padding: 0 40px 60px;
+      justify-items: center;
+    }
+
+    .genre-card {
+      position: relative;
+      width: 100%;
+      height: 200px;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .genre-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .genre-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.3s ease;
+    }
+
+    .genre-card:hover img {
+      opacity: 0.9;
+    }
+
+    .genre-overlay {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      padding: 12px 0;
+      font-size: 1.1em;
+      font-weight: 500;
+    }
+
+    .new-release-section {
+      text-align: center;
+      padding: 40px 20px 60px;
+      background-color: #fff;
+    }
+
+    .new-release-header {
+      font-size: 1.8em;
+      font-weight: 600;
+      margin-bottom: 30px;
+    }
+
+    .new-release-header span {
+      font-size: 0.8em;
+      color: #3366cc;
+      font-weight: normal;
+      cursor: pointer;
+      margin-left: 5px;
+    }
+
+    .books-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      padding: 0 40px;
+      justify-items: center;
+    }
+
+    .book-card {
+      width: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .book-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .book-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .book-title {
+      margin-top: 10px;
+      font-size: 0.95em;
+      color: #222;
+      font-weight: 500;
+      line-height: 1.3em;
+    }
+
+
+    @media (max-width: 1024px) {
+      .genres-container, .books-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .genres-container, .books-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      h1, h2 {
+        font-size: 1.6em;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .genres-container, .books-container {
+        grid-template-columns: 1fr;
+      }
+      .genre-card, .book-card img {
+        height: 200px;
+      }
+    }
+  </style>
+  <h1>Browse Genres</h1>
+<div>
+  <div class="genres-container">
+    <div class="genre-card">
+      <img src="./image/Frame 23.png" alt="Romance">
+    </div>
+
+    <div class="genre-card">
+      <img src="./image/image 20.png" alt="Action & Adventure">
+      <div class="genre-overlay">Action & Adventure</div>
+    </div>
+
+    <div class="genre-card">
+      <img src="./image/image 9 (1).png" alt="Children Books">
+      <div class="genre-overlay">Children Books</div>
+    </div>
+
+    <div class="genre-card">
+      <img src="./image/image 10.png" alt="Educational Books">
+      <div class="genre-overlay">Educational Books</div>
+    </div>
+
+    <div class="genre-card">
+      <img src="./image/image 18.png" alt="Christian Books">
+      <div class="genre-overlay">Christian Books</div>
+    </div>
+
+    <div class="genre-card">
+      <img src="./image/image 12.png" alt="Science Fiction">
+      <div class="genre-overlay">Science Fiction</div>
+    </div>
+
+    <div class="genre-card">
+      <img src="./image/image 23.png" alt="History & Biography">
+      <div class="genre-overlay">History & Biography</div>
+    </div>
+
+    <div class="genre-card">
+      <img src="./image/image 25.png" alt="Articles">
+      <div class="genre-overlay">Articles</div>
+    </div>
+  </div>
+  </div>
+
+
+
+  <h2>New Release<a href="#" class="view-all">(View all)</a></h2>
+
+  <div class="new-release">
+    <div class="book-card">
+      <img src="./image/30rachel-khong-cover-jumbo 1.png" alt="Real Americans">
+      <div class="book-title">Real Americans</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/zita 1.png" alt="Legend Of Zita The Spacegirl">
+      <div class="book-title">Legend Of Zita The Spacegirl</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/max 1.png" alt="On Calvary's Hill">
+      <div class="book-title">On Calvary's Hill</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/dune 1.png" alt="Dune">
+      <div class="book-title">Dune</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/brave 1.png" alt="Only Time Will Tell">
+      <div class="book-title">Only Time Will Tell</div>
+    </div>
+  </div>
+
+
+  <h2>New Release<a href="#" class="view-all">(View all)</a></h2>
+
+  <div class="new-release">
+    <div class="book-card">
+      <img src="./image/nora roberts 1.png" alt="Real Americans">
+      <div class="book-title">Minds Games</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/james rowlin 1.png" alt="Legend Of Zita The Spacegirl">
+      <div class="book-title">Kingdom of Bones</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/george martin 1.png" alt="On Calvary's Hill">
+      <div class="book-title">A Games of Thrones</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/chip 1.png" alt="Dune">
+      <div class="book-title">Decisive</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/chip 1 (1).png" alt="Only Time Will Tell">
+      <div class="book-title">Americanah</div>
+    </div>
+  </div>
+<div class="new-release">
+    <div class="book-card">
+      <img src="./image/atomic habits 1.png" alt="Real Americans">
+      <div class="book-title">Atomics Habits</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/shogun 1.png" alt="Legend Of Zita The Spacegirl">
+      <div class="book-title">Shogun </div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/diana-9781501169731_hr 1.png" alt="On Calvary's Hill">
+      <div class="book-title">Diana</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/little prince 1.png" alt="Dune">
+      <div class="book-title">  The Little prince</div>
+    </div>
+
+    <div class="book-card">
+      <img src="./image/little prince 1 (1).png" alt="Only Time Will Tell">
+      <div class="book-title">Why you Act The Way You Do</div>
+    </div>
+  </div>
+  <!-- <section>
+    <div class="">
+    <div>
+     <h1 class="inner">Shop on the go <br> Introducing the BOOKDIVERSE <br>Mobile app</h1>
+     <img src="./image/google-play 1.png" alt="">
+     <img src="./image/app-store 1.png" alt="">
+    </div>
+
+    <div>
+      <img src="./image/Rectangle.png" alt="">
+      <img src="./image/Rectangle (1).png" alt="">
+    </div>
+    </div>
+  </section> -->
+   <section class="bookdiverse-banner">
+    <div class="text-section">
+      <h1>
+        Shop on the go <br />
+        Introducing the BOOKDIVERSE<br />
+        Mobile app
+      </h1>
+
+      <div class="store-buttons">
+        <a href="#">
+          <img
+            src="./image/google-play 1.png"
+          />
+        </a>
+        <a href="#">
+          <img
+            src="./image/app-store 1.png"
+            alt="App Store"
+          />
+        </a>
+      </div>
+    </div>
+
+    <div class="phone-section">
+      <img
+        src="./image/Rectangle.png"
+        alt="Bookdiverse App Left"
+        class="phone phone-left"
+      />
+      <img
+        src="./image/Rectangle (1).png"
+        alt="Bookdiverse App Right"
+        class="phone phone-right"
+      />
+    </div>
+  </section>
+  <section class="bookstores-section">
+    <div class="title">
+      <h2>Bookstores <span>(View all)</span></h2>
+    </div>
+
+    <div class="bookstore-container">
+      <div class="bookstore-card">
+        <img src="./image/unsplash_dVWGwbCg6HM.png" alt="Bookit Bookstore">
+        <h3>Bookit Bookstore</h3>
+        <p class="rating">4.8 <span>★</span> Ratings</p>
+        <p class="location">Location: Ogb, Oyo st.</p>
+        <a href="#" class="visit">Visit</a>
+      </div>
+
+      <div class="bookstore-card">
+        <img src="./image/unsplash_dVWGwbCg6HM (1).png" alt="Delight Bookstore">
+        <h3>Delight Bookstore</h3>
+        <p class="rating">4.5 <span>★</span> Ratings</p>
+        <p class="location">Location: PH, Rivers st.</p>
+        <a href="#" class="visit">Visit</a>
+      </div>
+
+      <div class="bookstore-card">
+        <img src="./image/unsplash_dVWGwbCg6HM (2).png" alt="Litbooks Bookstore">
+        <h3>Litbooks Bookstore</h3>
+        <p class="rating">4.9 <span>★</span> Ratings</p>
+        <p class="location">Location: Kano, Kano st.</p>
+        <a href="#" class="visit">Visit</a>
+      </div>
+
+      <div class="bookstore-card">
+        <img src="./image/unsplash_dVWGwbCg6HM (3).png" alt="Grace Bookstore">
+        <h3>Grace Bookstore</h3>
+        <p class="rating">4.4 <span>★</span> Ratings</p>
+        <p class="location">Location: Achara, Enugu st.</p>
+        <a href="#" class="visit">Visit</a>
+      </div>
+    </div>
+  </section> 
+  <footer>
+  
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="./image/Frame 35181.png" alt="Bookdiverse Logo">
+      </div>
+
+      <svg class="footer-inner-curve" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 220">
+        <path fill="#f36b7f" d="M0,200 C400,60 1040,60 1440,200 L1440,220 L0,220 Z"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Library</h3>
+        <ul>
+          <li>Genres</li>
+          <li>Languages</li>
+          <li>Authors</li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Company</h3>
+        <ul>
+          <li>About us</li>
+          <li>Help</li>
+          <li>Become a Partner</li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Get the app</h3>
+        <div class="app-buttons">
+          <img src="./image/google-play 1.png" alt="Google Play">
+          <img src="./image/app-store 1.png" alt="App Store">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Contact us: 
+        <span class="icons">
+          <i><img src="./image/logos_facebook.png" alt=""></i>
+          <i><img src="./image/skill-icons_instagram.png" alt=""></i>
+          <i><img src="./image/prime_twitter.png" alt=""></i>
+          <i><img src="./image/logos_tiktok-icon.png" alt=""></i>
+        </span>
+      </p>
+      <p>Terms and privacy</p>
+      <p>Delivery & Returns</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
